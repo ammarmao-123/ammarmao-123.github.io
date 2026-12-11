@@ -1,0 +1,10 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+vendor/
+Gemfile.lock
+
+# Starter post held back from publishing (kept on this PC only)
+_drafts/2026-12-11-hello-world.md
+.serve.rb

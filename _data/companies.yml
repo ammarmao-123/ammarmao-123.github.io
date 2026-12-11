@@ -1,0 +1,27 @@
+# GBT — shown on the Home and About pages.
+# Note: the site describes Ammar's contribution and team leadership at GBT,
+# not ownership. Do not add other company names here.
+
+- id: gbt
+  name: Grand Block Technologies
+  short: GBT
+  url: https://www.gbt.ae
+  base: Dubai, UAE
+  reach: MENA & Africa
+  tagline: ICT & digital solutions partner
+  summary: >-
+    GBT is an end-to-end ICT solutions and integrated service-management
+    company serving governments, telecom operators, banks and enterprises.
+    As Group Regional Sales MD for MENA & Africa, I lead the commercial and
+    delivery teams that shape, win and deliver its largest programs.
+  areas:
+    - Smart-city & data consultancy
+    - Digital transformation & e-government
+    - Systems integration, ERP & CRM
+    - Point-to-point & multipoint wireless
+    - Fiber optic supply, splicing & OTDR testing
+    - Containerized data centers
+    - Banking technology & ATM solutions
+    - Airport navigation & ATC systems
+    - CCTV, access control & fire safety
+    - Power, UPS & critical infrastructure

@@ -1,0 +1,20 @@
+{%- assign nav = "Home:/|About:/about/|Projects:/projects/|Blog:/blog/|Contact:/contact/" | split: "|" -%}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} — home">ammar<i>.</i>osman</a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        {%- for item in nav -%}
+          {%- assign parts = item | split: ":" -%}
+          {%- assign href = parts[1] -%}
+          {%- if href == "/" -%}
+            {%- if page.url == "/" -%}{%- assign active = true -%}{%- else -%}{%- assign active = false -%}{%- endif -%}
+          {%- else -%}
+            {%- if page.url contains href -%}{%- assign active = true -%}{%- else -%}{%- assign active = false -%}{%- endif -%}
+          {%- endif -%}
+          <li><a href="{{ href | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ parts[0] }}</a></li>
+        {%- endfor -%}
+      </ul>
+    </nav>
+  </div>
+</header>

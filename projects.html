@@ -1,0 +1,28 @@
+---
+layout: page
+title: Projects
+permalink: /projects/
+eyebrow: Selected work
+heading: Programs and deals I've led
+lede: Programs delivered by GBT — most of which I've contributed to and led teams on — and the larger deals and programs from my years with operators and vendors.
+---
+{%- assign company = site.data.projects | where: "group", "gbt" -%}
+{%- assign career = site.data.projects | where: "group", "career" -%}
+
+<div class="section-head"><h2>Leading teams at GBT</h2></div>
+<div class="projects-full">
+  {%- for p in company -%}
+    {% include project-card.html project=p %}
+  {%- endfor -%}
+</div>
+
+<div class="section-head block"><h2>Earlier in my career</h2></div>
+<div class="projects-full">
+  {%- for p in career -%}
+    {% include project-card.html project=p %}
+  {%- endfor -%}
+</div>
+
+{% include research.html %}
+
+<p class="note">Client names are left out of respect for confidentiality. Figures are approximate and come from my own records of each engagement. Happy to talk through any of these in more depth — <a href="{{ '/contact/' | relative_url }}">get in touch</a>.</p>

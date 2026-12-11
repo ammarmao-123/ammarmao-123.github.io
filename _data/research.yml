@@ -1,0 +1,41 @@
+# Research work and publications — shown on the About and Projects pages.
+# Every entry was checked against the publisher's own page (IEEE Xplore, AIP).
+
+lab:
+  role: Wireless LTE Technology Researcher
+  org: Telecommunications Research Center Vienna (FTW)
+  place: Vienna, Austria
+  dates: 2006 – 2007
+  summary: >-
+    Research on LTE radio technology at Austria's telecommunications research
+    center, during the early 3GPP work on what became 4G.
+
+partner:
+  name: Prof. Abbas Mohammed
+  org: Blekinge Institute of Technology (BTH), Sweden
+
+publications:
+  - title: Performance Evaluation of a Low-Complexity OFDM UMTS-LTE System
+    authors: Ammar Osman, Abbas Mohammed
+    venue: IEEE Vehicular Technology Conference (VTC Spring 2008)
+    publisher: IEEE
+    year: 2008
+    pages: 2142–2146
+    doi: 10.1109/VETECS.2008.479
+    url: https://ieeexplore.ieee.org/document/4526035
+    summary: >-
+      Analyzes the requirements for the evolution of 3G UMTS into LTE and
+      evaluates the performance of a low-complexity OFDM-based LTE system.
+
+  - title: Multipath Wave Propagation Effects on the Performance of OFDM UMTS-LTE Communications System
+    authors: Ammar Osman, Abbas Mohammed, Zhe Yang
+    venue: AIP Conference Proceedings, vol. 1106
+    publisher: AIP
+    year: 2009
+    pages: 322–331
+    doi: 10.1063/1.3117109
+    url: https://doi.org/10.1063/1.3117109
+    summary: >-
+      Measures how noise and multipath fading in pedestrian and vehicular
+      environments affect bit and symbol error rates of LTE across modulation
+      formats.

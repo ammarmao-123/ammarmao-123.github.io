@@ -1,0 +1,18 @@
+{%- assign p = include.project -%}
+<article class="project-card" id="{{ p.id }}">
+  <div class="top">
+    <div>
+      <p class="kicker">{{ p.employer }} · {{ p.years }}</p>
+      <h3>{{ p.title }}</h3>
+      <p class="client">{{ p.client }}</p>
+    </div>
+    <div class="big"><b>{{ p.metric }}</b><span>{{ p.metric_label }}</span></div>
+  </div>
+  <dl class="case">
+    <dt>The situation</dt><dd>{{ p.challenge }}</dd>
+    <dt>{{ p.role_label | default: "What I did" }}</dt><dd>{{ p.role }}</dd>
+    <dt>What changed</dt>
+    <dd><ul>{% for o in p.outcomes %}<li>{{ o }}</li>{% endfor %}</ul></dd>
+  </dl>
+  <ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+</article>

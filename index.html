@@ -1,0 +1,81 @@
+---
+layout: default
+title: Home
+---
+<div class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Strategist · Commercial &amp; Sales Senior Professional · ICT &amp; Digital Transformation Leader</p>
+    <h1>Turning <span class="outline">technology</span> into <span class="accent-orange">growth.</span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lede">I'm Ammar — a strategist and senior commercial and sales professional in ICT and digital transformation. At GBT I lead the teams behind connectivity, banking and critical-infrastructure programs across MENA and Africa — building on 19 years leading sales and technology for telecom operators across the Middle East, Africa and Southeast Asia.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#gbt">My work at GBT →</a>
+          <a class="btn btn-ghost" href="{{ '/contact/' | relative_url }}">Get in touch</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <img src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Portrait of Ammar Osman" width="600" height="600"
+             onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
+        <div class="monogram" role="img" aria-label="Ammar Osman" hidden>{{ site.initials }}</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="ticker" aria-hidden="true"><div>
+  {%- assign topics = "Smart cities|Data centers|Fiber & wireless|Cybersecurity|Banking technology|Airport systems|ERP & AI|5G & OpenRAN" | split: "|" -%}
+  {%- for round in (1..2) -%}{%- for t in topics -%}<span>{{ t }}</span>✺{%- endfor -%}{%- endfor -%}
+</div></div>
+
+<div class="wrap">
+  <section class="stats" aria-label="At a glance">
+    <div class="stat"><b>19+</b><span>years in telecom &amp; ICT</span></div>
+    <div class="stat"><b>70+</b><span>people led across regions</span></div>
+    <div class="stat"><b>$100M</b><span>P&amp;L led</span></div>
+    <div class="stat"><b>300%</b><span>revenue growth in 4 years</span></div>
+  </section>
+
+  <section class="block" id="gbt">
+    <div class="section-head"><h2>Leading teams at GBT</h2><a href="{{ '/projects/' | relative_url }}">See the programs →</a></div>
+    {%- assign c = site.data.companies | first %}
+    <article class="venture">
+      <p class="kicker">{{ c.base }} · {{ c.reach }}</p>
+      <h3>{{ c.name }}</h3>
+      <p class="sub">{{ c.tagline }}</p>
+      <p>{{ c.summary }}</p>
+      <ul class="tags">{% for a in c.areas %}<li>{{ a }}</li>{% endfor %}</ul>
+      <a class="more" href="{{ c.url }}" rel="noopener">Visit {{ c.short }} ↗</a>
+    </article>
+  </section>
+
+  <section class="block">
+    <div class="section-head"><h2>Selected work</h2><a href="{{ '/projects/' | relative_url }}">All projects →</a></div>
+    <div class="work">
+      {%- assign featured = site.data.projects | where_exp: "p", "p.featured" | sort: "featured" -%}
+      {%- for p in featured limit: 3 %}
+      <a class="card" href="{{ '/projects/' | relative_url }}#{{ p.id }}">
+        <div class="m">{{ p.metric }}</div>
+        <div><h3>{{ p.title }}</h3><p>{{ p.client }} · {{ p.employer }}</p></div>
+      </a>
+      {%- endfor %}
+    </div>
+  </section>
+
+  {%- if site.posts.size > 0 %}
+  <section class="block">
+    <div class="section-head"><h2>Latest writing</h2><a href="{{ '/blog/' | relative_url }}">All posts →</a></div>
+    <div class="posts-list">
+      {%- for post in site.posts limit: 3 -%}
+        {% include post-card.html post=post compact=true %}
+      {%- endfor -%}
+    </div>
+  </section>
+  {%- endif %}
+
+  <section class="cta">
+    <h2>Let's talk.</h2>
+    <p>Planning a network, data center, smart-city or security program? I'm always happy to compare notes.</p>
+    <a class="btn btn-dark" href="{{ '/contact/' | relative_url }}">Send me a message →</a>
+  </section>
+</div>

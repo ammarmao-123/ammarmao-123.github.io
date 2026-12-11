@@ -1,0 +1,23 @@
+{%- assign r = site.data.research -%}
+<section class="research" id="research">
+  <div class="section-head block"><h2>Research &amp; publications</h2></div>
+  <div class="research-lab">
+    <p class="kicker">{{ r.lab.dates }} · {{ r.lab.place }}</p>
+    <h3>{{ r.lab.role }}</h3>
+    <p class="org">{{ r.lab.org }}</p>
+    <p>{{ r.lab.summary }} My research continued at {{ r.partner.org }} with {{ r.partner.name }}, and led to these papers:</p>
+  </div>
+  <ol class="pubs">
+    {%- for p in r.publications %}
+    <li>
+      <a href="{{ p.url }}" rel="noopener">
+        <span class="pub-meta"><b>{{ p.publisher }}</b> · {{ p.year }}</span>
+        <span class="pub-title">{{ p.title }}</span>
+        <span class="pub-venue">{{ p.authors }} — {{ p.venue }}, pp. {{ p.pages }}. DOI {{ p.doi }}</span>
+        {%- unless include.compact %}<span class="pub-sum">{{ p.summary }}</span>{% endunless %}
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>

@@ -1,0 +1,279 @@
+# Projects / case studies. Clients are anonymized on purpose.
+# group: gbt = programs I contributed to and led teams on at GBT;
+#        career = earlier employers.
+# featured: 1, 2, 3 shows it on the home page in that order (1 = the large card).
+
+# ---------- At GBT ----------
+- id: smart-city-data
+  group: gbt
+  title: Smart-city data programs
+  client: Government digital authority & a destination giga-project, GCC
+  employer: GBT
+  years: 2023 – present
+  metric: "2"
+  metric_label: national-scale smart-city programs
+  role_label: What GBT did
+  summary: >-
+    A GBT engagement turning smart-city ambitions into a working data
+    foundation — governance, a city-wide data model and the analytics on top.
+  challenge: >-
+    Both clients had a bold smart-city vision, but data sat in silos across
+    many entities, with no shared model, classification or sharing policy.
+  role: >-
+    GBT followed a six-step approach: secure the mandate, assess the gaps,
+    plan the budget, build a city-wide data model, restructure governance and
+    data classification, then deploy a unified platform.
+  outcomes:
+    - Project planning, data governance and a city-wide data model with data injection
+    - Analytics, reporting and a compliance framework
+    - Roadmap, digital-need assessment and smart living & mobility models
+  tags: [Smart cities, Data governance, E-government]
+
+- id: sudan-banking-tech
+  group: gbt
+  featured: 2
+  title: Banking technology for a national banking sector
+  client: The central bank and 25+ commercial banks, Sudan
+  employer: GBT
+  years: 2023 – present
+  metric: "25+"
+  metric_label: banks served
+  role_label: My role
+  summary: >-
+    Supplying, installing and supporting the cash, ATM and branch technology
+    that keeps a country's banks running.
+  challenge: >-
+    Banks needed reliable cash-handling and self-service equipment — and,
+    just as important, local engineers who could keep it running every day.
+  role: >-
+    I led the commercial and delivery teams providing ATM and cash-handling
+    solutions, counting and forgery-detection machines, cheque scanners, queue
+    management and vault doors, backed by an engineering workshop, a 24/7
+    support desk and hands-on staff training.
+  outcomes:
+    - Solutions in service at the central bank and more than 25 commercial banks
+    - First- and second-line maintenance with a 24/7 call center
+    - ATM technical training delivered for banks in several countries
+  tags: [Banking technology, ATM solutions, Managed support]
+
+- id: aviation-systems
+  group: gbt
+  title: Airport navigation & air-traffic systems
+  client: Civil aviation authority and two airports, Sudan
+  employer: GBT
+  years: 2023 – present
+  metric: ILS
+  metric_label: DVOR, ATC & weather systems
+  role_label: My role
+  summary: >-
+    Equipping airports with the navigation, communication and terminal
+    systems that keep flights safe and passengers moving.
+  challenge: >-
+    Airports need specialist safety-critical systems that are hard to source,
+    install and maintain locally.
+  role: >-
+    I led the teams supplying and installing instrument landing systems,
+    DVOR/VOR, ATC consoles, automatic weather stations, HF/VHF communications,
+    VSAT and runway lighting — plus terminal equipment such as passport-control
+    kiosks.
+  outcomes:
+    - Navigation, communication and weather systems for aviation clients
+    - Terminal and passenger equipment from counters to announcement systems
+    - Local installation and maintenance for safety-critical equipment
+  tags: [Aviation, ILS / DVOR, VSAT]
+
+- id: operator-connectivity
+  group: gbt
+  title: Long-haul wireless & fiber for mobile operators
+  client: Mobile operators, East & West Africa
+  employer: GBT
+  years: 2023 – present
+  metric: 200+ km
+  metric_label: wireless hops at up to 1 Gbps
+  role_label: My role
+  summary: >-
+    Fast, affordable backhaul where laying fiber is slow or uneconomic — and
+    certified fiber where it isn't.
+  challenge: >-
+    Operators needed to connect remote sites quickly, without the cost and
+    delay of trenching fiber everywhere.
+  role: >-
+    I led the team that designed point-to-point and multipoint wireless links,
+    validated them in proof-of-concept trials with the operator, and supplied,
+    spliced and OTDR-certified fiber for the routes that needed it.
+  outcomes:
+    - Point-to-point links up to 1 Gbps over 200+ km; multipoint sectors to 40 km
+    - Proof of concept run with the operator before any commitment
+    - Every new fiber link certified with an OTDR baseline signature
+  tags: [Wireless backhaul, Fiber optics, Telecom]
+
+- id: critical-infrastructure
+  group: gbt
+  title: Security, power & data-center infrastructure
+  client: Power utilities, ministries, oil companies & UN agencies, Sudan
+  employer: GBT
+  years: 2023 – present
+  metric: 24/7
+  metric_label: support desk & engineering workshop
+  role_label: My role
+  summary: >-
+    Protecting and powering critical sites — from CCTV and access control to
+    data-center fit-out and UPS.
+  challenge: >-
+    Critical public and energy-sector sites needed secure, always-on
+    infrastructure in a demanding operating environment.
+  role: >-
+    I led the teams designing data centers and fiber networks, installing CCTV,
+    access control, fire detection and screening equipment, and keeping sites
+    powered with UPS, batteries and voltage regulation.
+  outcomes:
+    - End-to-end delivery from site survey to commissioning
+    - Preventive maintenance and incident support around the clock
+    - Equipment kept running by a dedicated engineering workshop
+  tags: [Security, Data centers, Power]
+
+- id: mena-africa-gtm
+  group: gbt
+  featured: 3
+  title: Regional go-to-market for secure network infrastructure
+  client: Operators and enterprises, MENA & Africa
+  employer: GBT
+  years: 2023 – present
+  metric: +25%
+  metric_label: above annual sales target (2024)
+  summary: >-
+    Designed and run the regional go-to-market for secure, resilient network
+    and cybersecurity offerings across the Middle East and Africa.
+  challenge: >-
+    Customers wanted digital transformation, but security worries were slowing
+    decisions down.
+  role: >-
+    I lead enterprise B2B sales for the region, built cybersecurity frameworks
+    into our solutions, and pulled sales and delivery teams together to move faster.
+  outcomes:
+    - Market share up 15%; 2024 sales target beaten by 25%
+    - ~20% average year-over-year growth from renewals and expansions
+    - Delivery times down 22%; customer satisfaction up 18 points
+  tags: [Go-to-market, Cybersecurity, Enterprise sales]
+
+# ---------- Earlier in my career ----------
+- id: gcc-network-rollouts
+  group: career
+  featured: 1
+  title: Next-generation network rollouts in 9 countries
+  client: Two Tier-1 operator groups, GCC & Southeast Asia
+  employer: Ericsson
+  years: 2013 – 2017
+  metric: $150M+
+  metric_label: in contract wins
+  summary: >-
+    As CTO for two operator groups, I set the technology and sales vision for 4G,
+    early 5G, vRAN, IoT and fixed-wireless rollouts across nine markets.
+  challenge: >-
+    Operators were under pressure to roll out new network generations quickly
+    while proving the business case to their boards and keeping costs in check.
+  role: >-
+    I owned the technology vision and the C-suite relationships (18+ executives),
+    translating network roadmaps into investment cases and leading the regional
+    teams that designed and delivered them.
+  outcomes:
+    - $150M+ in contract wins and a 23% lift in market share
+    - Network performance up ~35% and operating costs down ~28% across 7 operators
+    - 10 strategic partnerships worth ~$75M in next-generation solutions
+  tags: [4G / 5G, vRAN, IoT, FWA]
+
+- id: se-asia-transformation
+  group: career
+  title: Digital transformation & cybersecurity program
+  client: Tier-1 mobile operator group, Southeast Asia
+  employer: Petallion
+  years: 2017 – 2020
+  metric: $50M+
+  metric_label: in contracts across 5 projects
+  summary: >-
+    Shaped and sold a multi-project transformation and security program for a
+    regional operator group — and then made sure it landed on time and on budget.
+  challenge: >-
+    A large operator group needed to modernize its fixed and wireless networks
+    and harden security, without the program drifting over budget the way large
+    transformations often do.
+  role: >-
+    I defined the go-to-market and transformation strategy, built the commercial
+    case with the client's C-suite, led vendor selection and contract negotiation,
+    and applied a strict estimation and costing method to every workstream.
+  outcomes:
+    - $50M+ in contracts secured across five major projects
+    - 100% on-time, on-budget delivery
+    - Client operating expenses reduced by around 30%
+  tags: [Digital transformation, Cybersecurity, Network modernization]
+
+- id: gcc-oss
+  group: career
+  title: OSS platform deal for a regional operator group
+  client: Tier-1 operator group, GCC
+  employer: Ericsson
+  years: 2013 – 2017
+  metric: $25M+
+  metric_label: in OSS enterprise sales
+  summary: >-
+    Led a large operations-support-systems sale that sped up the client's
+    technology adoption and opened new revenue across the region.
+  challenge: >-
+    The client's operations tooling was holding back how fast it could launch
+    and run new services across its operating companies.
+  role: >-
+    I built the solution story with the client's technology and commercial
+    leaders, aligned it to their monetization goals, and steered the deal from
+    first conversation to signature.
+  outcomes:
+    - $25M+ in OSS deals closed
+    - Faster technology adoption across the group's operating companies
+    - Cloud and SDN programs that lifted ARPU ~18% on a $42M base
+  tags: [OSS / BSS, Cloud, SDN]
+
+- id: east-africa-new-business
+  group: career
+  title: Building new ICT business in East Africa
+  client: Enterprise and telecom customers, East Africa
+  employer: METCO
+  years: 2021 – 2023
+  metric: +72%
+  metric_label: year-over-year new business
+  summary: >-
+    Grew a new-business pipeline in unified communications, data centers and
+    outside-plant networks during a difficult period for the region.
+  challenge: >-
+    Customers needed modern communications and infrastructure, but in an
+    uncertain market every deal had to be de-risked and delivered reliably.
+  role: >-
+    I led business development and key-account management, ran escalations
+    personally, and kept delivery tight across SOC, OSS/BSS, FTTx and
+    active/passive network projects.
+  outcomes:
+    - $4.8M in UC, data center and OSP contracts across 5 customers
+    - 97% on-time delivery and 92% customer satisfaction
+    - 95% client retention with 40% account revenue expansion
+  tags: [Unified communications, Data centers, FTTx]
+
+- id: tender-program
+  group: career
+  title: Tender & RFP program across 25+ bids
+  client: Government, operator and enterprise buyers, East Africa
+  employer: METCO
+  years: 2021 – 2023
+  metric: 25+
+  metric_label: tenders and negotiations
+  summary: >-
+    Rebuilt how we approached tenders — from bid/no-bid decisions to vendor
+    negotiation — to win profitably rather than just win.
+  challenge: >-
+    Bids were resource-hungry and margins were thin, so the team needed a more
+    disciplined way to choose, price and negotiate.
+  role: >-
+    I ran vendor management and the RFP process end to end, set up clearer
+    resource planning, and negotiated with suppliers and customers.
+  outcomes:
+    - Resource allocation improved by ~28%
+    - Implementation costs cut by ~15%, lifting contract profitability
+    - 35+ escalations resolved at a 100% resolution rate
+  tags: [RFP management, Vendor negotiation, Key accounts]

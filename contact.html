@@ -1,0 +1,46 @@
+---
+layout: page
+title: Contact
+permalink: /contact/
+eyebrow: Contact
+heading: Let's talk
+lede: Questions about a post, a project you'd like a second opinion on, or an opportunity to work together — I read every message.
+---
+<div class="contact-grid">
+  <form class="form" id="contact-form" data-to="{{ site.email }}" novalidate>
+    <div class="field">
+      <label for="cf-name">Your name</label>
+      <input id="cf-name" name="name" type="text" autocomplete="name" required aria-describedby="cf-name-error">
+      <span class="error" id="cf-name-error" aria-live="polite"></span>
+    </div>
+    <div class="field">
+      <label for="cf-email">Your email</label>
+      <input id="cf-email" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-error">
+      <span class="error" id="cf-email-error" aria-live="polite"></span>
+    </div>
+    <div class="field">
+      <label for="cf-subject">Subject <span class="meta">(optional)</span></label>
+      <input id="cf-subject" name="subject" type="text" maxlength="150">
+    </div>
+    <div class="field">
+      <label for="cf-message">Message</label>
+      <textarea id="cf-message" name="message" required aria-describedby="cf-message-error"></textarea>
+      <span class="error" id="cf-message-error" aria-live="polite"></span>
+    </div>
+    <p class="form-hint">Clicking the button opens your own email app with this message ready to send — nothing is sent or stored by this website.</p>
+    <div><button class="btn btn-primary" type="submit">Open in my email app</button></div>
+    <p class="form-status" id="form-status" role="status"></p>
+  </form>
+
+  <div class="direct">
+    <h2>Or email me directly</h2>
+    <p class="addr"><a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <button class="copy-btn" type="button" id="copy-email">Copy address</button></p>
+    {%- if site.linkedin != "" %}
+    <h3>Elsewhere</h3>
+    <p><a href="{{ site.linkedin }}" rel="me noopener">LinkedIn</a></p>
+    {%- endif %}
+    <p class="meta">Based in {{ site.location }} (GMT+4). I usually reply within a few days.</p>
+  </div>
+</div>
+<script src="{{ '/assets/js/contact.js' | relative_url }}" defer></script>

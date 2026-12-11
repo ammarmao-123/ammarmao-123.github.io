@@ -1,0 +1,55 @@
+# ------------------------------------------------------------------
+#  Site settings — edit these freely. Restart the preview after edits.
+# ------------------------------------------------------------------
+title: Ammar Osman
+author: Ammar Osman
+initials: AO
+tagline: Strategist · Commercial & Sales Senior Professional · ICT & Digital Transformation Leader
+description: >-
+  Ammar Osman — strategist, commercial and sales senior professional, and ICT &
+  digital transformation leader. Group Regional Sales MD at Grand Block Technologies (GBT),
+  leading teams on connectivity, banking and critical-infrastructure
+  programs, with 19+ years helping operators, governments and enterprises
+  across MENA and Africa turn technology into growth.
+email: ammar.osman@outlook.com
+location: Dubai, UAE
+
+# Optional — paste your full profile URL to show a LinkedIn link, e.g.
+# linkedin: https://www.linkedin.com/in/your-handle
+linkedin: ""
+
+# Fill these in when you put the site online (see README.md).
+# For https://yourname.github.io leave baseurl empty.
+url: "https://ammarmao-123.github.io"
+baseurl: ""
+
+lang: en
+timezone: Asia/Dubai
+permalink: /blog/:year/:month/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - preview.ps1
+  - vendor
+  - .jekyll-cache

@@ -1,0 +1,18 @@
+---
+layout: page
+title: Blog
+permalink: /blog/
+eyebrow: Writing
+heading: Notes on technology, selling and leading
+lede: What I'm learning about telecom, cloud and AI — and about building teams and closing deals across very different markets.
+---
+{%- if site.posts.size > 0 %}
+<div class="posts-list">
+  {%- for post in site.posts -%}
+    {% include post-card.html post=post %}
+  {%- endfor -%}
+</div>
+{%- else %}
+<p class="meta">No posts yet — check back soon.</p>
+{%- endif %}
+<p class="note" style="margin-top:32px">Prefer a feed reader? Subscribe via <a href="{{ '/feed.xml' | relative_url }}">RSS</a>.</p>
